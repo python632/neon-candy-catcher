@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    /* Background yahan normal rahega, blur nahi hoga */
+    background-image: url('c.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#game-container {
+    position: relative;
+    padding: 20px;
+    border-radius: 60px;
+    /* Glassmorphism Effect: Container blur hoga aur uske andar pic blur dikhegi */
+    backdrop-filter: blur(15px); 
+    background: rgba(255, 255, 255, 0.1); 
+    border: 6px solid rgb(10, 99, 134);
+    box-shadow: 0 10px 30px rgb(116, 223, 241);
+    
+}
+
+
+
+#score {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* Aesthetic Styling */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 4px solid rgb(10, 99, 134);
+    box-shadow: 0 10px 30px rgb(116, 223, 241);
+    padding: 10px 30px;
+    border-radius: 50px;
+    
+    font-size: 30px;
+    color: white;
+    text-shadow: 0 0 10px #FF6B6B;
+    font-weight: bold;
+    z-index: 5;
+    pointer-events: none;
+}
+
+canvas {
+    border-radius: 30px;
+    background-color: transparent;
+    display: block;
+}
+
+/* --- Welcome Message --- */
+#welcome-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    border: 4px solid rgb(141, 8, 90);
+    padding: 40px 60px;
+    border-radius: 60px;
+    font-family: 'Comic Sans MS', cursive;
+    font-size: 40px;
+    color: rgb(126, 11, 49);
+    text-shadow: 0 0 15px #FF6B6B, 0 0 25px #4ECDC4;
+    text-align: center;
+    z-index: 20;
+    pointer-events: none;
+    animation: zoomFade 4s ease-out forwards;
+}
+
+@keyframes zoomFade {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+    30% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    70% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(1.2); }
+}
+#game-over-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    /* Wahi Glassmorphism jo welcome message mein hai */
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    border: 6px solid rgb(7, 96, 114);
+    padding: 40px 60px;
+    border-radius: 40px;
+    
+    /* Text aur Center Alignment */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 10px #FF6B6B;
+    text-align: center;
+    z-index: 30;
+}
+
+#game-over-message button {
+    margin: 10px;
+    padding: 12px 30px;
+    font-family: 'Comic Sans MS', cursive;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    /* Neon Candy Buttons */
+    background: transparent;
+    color: rgb(242, 243, 243);
+    text-shadow: 0 0 10px #FF6B6B;
+    border: 3px solid #04726b;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #a70644;
+    transition: 0.3s;
+}
+
+#game-over-message button:hover {
+    background: #ee3b7f;
+    color: rgb(245, 240, 240);
+    box-shadow: 0 0 20px #063a88;
+}

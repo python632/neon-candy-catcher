@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NeonNexus Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Welcome Message -->
+        <div id="welcome-message">WELCOME<br>HADEESA CHOHAN</div>
+        
+        <!-- Game Over Message with Buttons (Sirf ek baar) -->
+        <div id="game-over-message" style="display: none;">
+            Skill issue fr. 💀<br>Game Over.<br><br>
+            <button onclick="retryGame()">Retry</button>
+            <button onclick="exitGame()">Exit</button>
+        </div>
+        
+        <div id="score">0</div>
+        
+        <!-- Blur Layer -->
+        <div class="blur-overlay"></div>
+        
+        <canvas id="pongCanvas" width="800" height="500"></canvas>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
